@@ -1,0 +1,14 @@
+{
+  "name": "finviz-multi-live",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "echo no-build"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  }
+}
